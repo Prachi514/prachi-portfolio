@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Prachi Nikam Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: linear-gradient(135deg, #020617, #0f172a, #1e1b4b);
+    background-size: 400% 400%;
+    animation: gradientBG 12s ease infinite;
+    color: white;
+    overflow-x: hidden;
+}
+
+@keyframes gradientBG {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    width: 400px;
+    height: 400px;
+    background: #a78bfa;
+    filter: blur(150px);
+    top: -100px;
+    left: -100px;
+    opacity: 0.3;
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+    backdrop-filter: blur(12px);
+    background: rgba(2, 6, 23, 0.6);
+    padding: 18px 10%;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.navbar h3 {
+    color: #a78bfa;
+}
+
+.navbar a {
+    margin-left: 20px;
+    color: #cbd5f5;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #a78bfa;
+}
+
+.hero {
+    padding: 120px 10%;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 55px;
+}
+
+.hero span {
+    background: linear-gradient(45deg, #a78bfa, #38bdf8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.typing {
+    font-size: 18px;
+    margin-top: 10px;
+    color: #94a3b8;
+}
+
+.buttons a {
+    padding: 12px 25px;
+    border-radius: 10px;
+    text-decoration: none;
+    margin: 10px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: linear-gradient(45deg, #a78bfa, #38bdf8);
+    color: black;
+}
+
+.btn-primary:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px #a78bfa;
+}
+
+.btn-outline {
+    border: 1px solid #a78bfa;
+    color: #a78bfa;
+}
+
+.btn-outline:hover {
+    background: #a78bfa;
+    color: black;
+}
+
+.section {
+    padding: 80px 10%;
+}
+
+.section h2 {
+    margin-bottom: 25px;
+    color: #a78bfa;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: rgba(30, 27, 75, 0.5);
+    padding: 25px;
+    border-radius: 15px;
+    backdrop-filter: blur(12px);
+    transition: 0.4s;
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+.card:hover {
+    transform: translateY(-12px) scale(1.05);
+    box-shadow: 0 0 30px rgba(167, 139, 250, 0.6);
+}
+
+.card a {
+    color: #a78bfa;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.skills span {
+    background: rgba(30, 27, 75, 0.6);
+    padding: 10px 15px;
+    border-radius: 20px;
+    margin: 5px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.skills span:hover {
+    background: #a78bfa;
+    color: black;
+}
+
+.fade {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: 0.6s;
+}
+
+.fade.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<div class="navbar">
+    <h3>Prachi</h3>
+    <div>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+    </div>
+</div>
+
+<!-- HERO -->
+
+<div class="hero">
+    <h1>Hi, I'm <span>Prachi Nikam</span></h1>
+    <div class="typing" id="typing"></div>
+
+```
+<div class="buttons">
+    <a class="btn-primary" href="resume.pdf" download>Download CV</a>
+    <a class="btn-outline" href="mailto:prachinikam154@gmail.com">Contact Me</a>
+</div>
+
+</div>
+
+<!-- ABOUT -->
+
+<div class="section fade">
+    <h2>About Me</h2>
+    <p>
+        I am a Data Science student passionate about solving real-world problems using data analysis,
+        machine learning, and business intelligence tools.
+    </p>
+</div>
+
+<!-- PROJECTS -->
+
+<div class="section fade" id="projects">
+    <h2>Projects</h2>
+
+
+<div class="projects">
+
+    <div class="card">
+        <h3>Customer Segmentation</h3>
+        <p>Clustering customers using ML techniques.</p>
+        <a href="https://github.com/Prachi514/customer-segmentation-project">View Project →</a>
+    </div>
+
+    <div class="card">
+        <h3>Blinkit Dashboard</h3>
+        <p>Power BI dashboard analyzing sales KPIs.</p>
+        <a href="https://github.com/Prachi514/Blinkit-Sales-Performance-Dashboard">View Project →</a>
+    </div>
+
+    <div class="card">
+        <h3>Netflix Dashboard</h3>
+        <p>Tableau dashboard for insights.</p>
+        <a href="https://github.com/Prachi514/Netflix-Sales-Dashboard-Using-Tableau-">View Project →</a>
+    </div>
+
+</div>
+
+
+</div>
+
+<!-- SKILLS -->
+
+<div class="section fade" id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+        <span>Python</span>
+        <span>SQL</span>
+        <span>Power BI</span>
+        <span>Tableau</span>
+        <span>Pandas</span>
+        <span>NumPy</span>
+    </div>
+</div>
+
+<!-- EDUCATION -->
+
+<div class="section fade" id="education">
+    <h2>Education</h2>
+
+<div class="projects">
+
+    <div class="card">
+        <h3>B.Tech - Computer Science</h3>
+        <p>Lovely Professional University</p>
+        <p>2022 – 2026 | CGPA: 6.90</p>
+    </div>
+
+    <div class="card">
+        <h3>Intermediate</h3>
+        <p>Kalasagar Academy, Wai</p>
+        <p>86.83%</p>
+    </div>
+
+    <div class="card">
+        <h3>Matriculation</h3>
+        <p>MKSSS Kanya Shala, Satara</p>
+        <p>93.80%</p>
+    </div>
+
+</div>
+
+</div>
+
+<!-- CERTIFICATIONS -->
+
+<div class="section fade" id="certifications">
+    <h2>Certifications</h2>
+
+<div class="projects">
+
+    <div class="card">
+        <h3>IBM DevOps & Software Engineering</h3>
+    </div>
+
+    <div class="card">
+        <h3>Supervised Machine Learning</h3>
+    </div>
+
+    <div class="card">
+        <h3>Data Analysis with Tableau</h3>
+    </div>
+
+    <div class="card">
+        <h3>Cloud Computing (NPTEL)</h3>
+    </div>
+
+    <div class="card">
+        <h3>Excel for Data Analytics</h3>
+    </div>
+
+</div>
+
+</div>
+
+<!-- CONTACT -->
+
+<div class="section contact fade" id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:prachinikam154@gmail.com">prachinikam154@gmail.com</a></p>
+</div>
+
+<script>
+// Typing effect
+const text = ["Data Scientist", "ML Engineer", "DevOps Learner"];
+let i = 0, j = 0;
+let current = "", isDeleting = false;
+
+function type() {
+    if (i < text.length) {
+        if (!isDeleting && j <= text[i].length) {
+            current = text[i].substring(0, j++);
+        } else if (isDeleting && j >= 0) {
+            current = text[i].substring(0, j--);
+        }
+
+        document.getElementById("typing").innerHTML = current;
+
+        if (j === text[i].length) isDeleting = true;
+        if (j === 0) {
+            isDeleting = false;
+            i = (i + 1) % text.length;
+        }
+    }
+    setTimeout(type, isDeleting ? 50 : 100);
+}
+type();
+
+// Scroll animation
+const fades = document.querySelectorAll('.fade');
+window.addEventListener('scroll', () => {
+    fades.forEach(f => {
+        if (f.getBoundingClientRect().top < window.innerHeight - 100) {
+            f.classList.add('show');
+        }
+    });
+});
+</script>
+
+</body>
+</html>
